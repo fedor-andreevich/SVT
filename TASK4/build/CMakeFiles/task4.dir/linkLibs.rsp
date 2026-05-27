@@ -1,0 +1,1 @@
+  -LC:/Users/fedor_andreich/Downloads/SVT/INMOST/install_mesh  -LC:/Users/fedor_andreich/Downloads/SVT/INMOST/install_mesh/lib  C:/Users/fedor_andreich/Downloads/SVT/INMOST/install_mesh/lib/libinmost.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
